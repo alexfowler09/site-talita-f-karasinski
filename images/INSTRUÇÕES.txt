@@ -1,0 +1,131 @@
+# Instruções para Adicionar Imagens
+
+## Imagens Necessárias
+
+### 1. profile.jpg
+**Descrição**: Foto profissional da psicóloga Talita Karasinski
+**Formato**: JPG ou PNG
+**Dimensões recomendadas**: 800x1000px (proporção 3:4 - retrato)
+**Localização**: `images/profile.jpg`
+**Onde aparece**: Seção "Sobre Mim"
+**Dicas**:
+- Foto com boa iluminação
+- Fundo neutro ou desfocado
+- Expressão amigável e profissional
+- Vestimenta profissional
+
+---
+
+### 2. hero-background.jpg (OPCIONAL)
+**Descrição**: Imagem de fundo para a seção Hero (topo do site)
+**Formato**: JPG
+**Dimensões recomendadas**: 1920x1080px (paisagem)
+**Localização**: `images/hero-background.jpg`
+**Onde aparece**: Fundo da seção principal com a frase sobre autoconhecimento
+**Nota**: OPCIONAL - O site já está usando uma imagem do Unsplash (mindfulness/yoga). Se preferir usar uma imagem local, adicione o arquivo aqui e atualize o CSS.
+**Sugestões de imagens**:
+- Imagens suaves relacionadas a terapia, natureza, meditação
+- Imagens abstratas com tons pastéis
+- Fotos com bokeh (fundo desfocado)
+- Considere usar imagens gratuitas de sites como:
+  - Unsplash (unsplash.com)
+  - Pexels (pexels.com)
+  - Pixabay (pixabay.com)
+
+---
+
+### 3. logo.png (OPCIONAL)
+**Descrição**: Logo da psicóloga (se houver)
+**Formato**: PNG com fundo transparente
+**Dimensões recomendadas**: 200x200px ou 400x400px (quadrado)
+**Localização**: `images/logo.png`
+**Onde aparece**: Cabeçalho do site
+**Nota**: Atualmente o site usa apenas o nome "Talita Karasinski" em texto estilizado, que funciona muito bem. Só adicione um logo se você tiver um design profissional.
+
+---
+
+## Como Adicionar as Imagens
+
+1. Prepare as imagens com as especificações acima
+2. Renomeie os arquivos exatamente como indicado:
+   - `profile.jpg`
+   - `hero-background.jpg` (opcional)
+   - `logo.png` (opcional)
+3. Coloque os arquivos nesta pasta (`images/`)
+4. Recarregue o site no navegador
+
+---
+
+## Imagens SVG Decorativas (Já Incluídas)
+
+O site já inclui imagens SVG decorativas criadas especialmente para o projeto:
+
+### brain-decorative.svg
+- Cérebro estilizado em tons turquesa
+- Usado como elemento decorativo de fundo
+
+### growth-decorative.svg
+- Planta crescendo (símbolo de crescimento pessoal)
+- Aparece sutilmente atrás dos títulos das seções
+- Representa transformação e desenvolvimento
+
+**Nota**: Estes SVGs já estão integrados ao design e não precisam ser substituídos.
+
+---
+
+## Otimização de Imagens
+
+Para melhor performance do site, otimize as imagens antes de adicionar:
+
+### Ferramentas Online Gratuitas:
+- **TinyPNG** (tinypng.com) - Reduz tamanho de PNG/JPG sem perder qualidade
+- **Compressor.io** - Compressão de imagens
+- **Squoosh** (squoosh.app) - Google's image optimizer
+
+### Tamanho Recomendado de Arquivo:
+- `profile.jpg`: máximo 200KB
+- `hero-background.jpg`: máximo 300KB
+- `logo.png`: máximo 50KB
+
+---
+
+## Banco de Imagens Gratuitas
+
+Se precisar de imagens de stock (especialmente para hero-background):
+
+### Recomendados:
+- **Unsplash** (unsplash.com)
+  - Alta qualidade, gratuitas para uso comercial
+  - Busque por: "therapy", "meditation", "calm", "nature", "peaceful"
+
+- **Pexels** (pexels.com)
+  - Fotos e vídeos gratuitos
+  - Boa variedade de imagens relacionadas a psicologia
+
+- **Pixabay** (pixabay.com)
+  - Grande variedade
+  - Licença livre
+
+### Termos de Busca Sugeridos:
+- "therapy"
+- "meditation"
+- "mental health"
+- "calm"
+- "peaceful"
+- "mindfulness"
+- "self care"
+- "serenity"
+
+---
+
+## Cores Compatíveis
+
+O site usa uma paleta turquesa (#5FCCC5). Ao escolher imagens, prefira:
+- Tons neutros (branco, bege, cinza)
+- Tons pastéis suaves
+- Verde-água, azul claro
+- Evite cores muito vibrantes ou contrastantes
+
+---
+
+**Dúvidas?** Consulte o README.md na pasta principal do projeto.

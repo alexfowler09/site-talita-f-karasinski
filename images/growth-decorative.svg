@@ -1,0 +1,28 @@
+<!-- Imagem decorativa SVG - Planta crescendo (símbolo de crescimento pessoal) -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+    <defs>
+        <linearGradient id="leafGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" style="stop-color:#7FD9D4;stop-opacity:1" />
+            <stop offset="100%" style="stop-color:#5FCCC5;stop-opacity:1" />
+        </linearGradient>
+    </defs>
+
+    <!-- Caule -->
+    <path d="M100 160 Q95 120 100 80 Q105 40 100 20" stroke="#4DB8B3" stroke-width="4" fill="none" stroke-linecap="round"/>
+
+    <!-- Folhas -->
+    <ellipse cx="80" cy="100" rx="25" ry="15" fill="url(#leafGradient)" transform="rotate(-45 80 100)" opacity="0.9"/>
+    <ellipse cx="120" cy="80" rx="25" ry="15" fill="url(#leafGradient)" transform="rotate(45 120 80)" opacity="0.9"/>
+    <ellipse cx="85" cy="60" rx="20" ry="12" fill="url(#leafGradient)" transform="rotate(-30 85 60)" opacity="0.8"/>
+    <ellipse cx="115" cy="50" rx="20" ry="12" fill="url(#leafGradient)" transform="rotate(30 115 50)" opacity="0.8"/>
+
+    <!-- Flor no topo -->
+    <circle cx="100" cy="20" r="8" fill="#5FCCC5" opacity="0.9"/>
+    <circle cx="95" cy="15" r="5" fill="#7FD9D4" opacity="0.8"/>
+    <circle cx="105" cy="15" r="5" fill="#7FD9D4" opacity="0.8"/>
+    <circle cx="93" cy="22" r="5" fill="#7FD9D4" opacity="0.8"/>
+    <circle cx="107" cy="22" r="5" fill="#7FD9D4" opacity="0.8"/>
+
+    <!-- Base/terra -->
+    <ellipse cx="100" cy="165" rx="40" ry="10" fill="#4DB8B3" opacity="0.3"/>
+</svg>
